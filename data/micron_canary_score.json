@@ -1,17 +1,17 @@
 {
   "available": true,
-  "as_of": "2026-12-02",
-  "score": 61.7,
+  "as_of": "2026-12-03",
+  "score": 61.5,
   "status": "Hot",
   "symbol": "MU",
   "price": {
-    "latest": 737.2791137695312,
-    "latest_date": "2026-12-02",
-    "return_1m": -0.11553750642776861,
-    "return_3m": -0.22873071360845876,
-    "distance_50dma": -0.15146278279396808,
-    "distance_200dma": -0.05738033378582352,
-    "drawdown_from_52w_high": -0.39227682831154465,
+    "latest": 761.0999755859375,
+    "latest_date": "2026-12-03",
+    "return_1m": -0.10992866645281874,
+    "return_3m": -0.20554002755984746,
+    "distance_50dma": -0.11737578804191195,
+    "distance_200dma": -0.028928224948588932,
+    "drawdown_from_52w_high": -0.37264180892057874,
     "range_52w": {
       "high": 1213.1824951171875
     }
@@ -28,7 +28,7 @@
     "ttm_revenue": 90274000000.0,
     "ttm_net_income": 50469000000.0,
     "ttm_diluted_eps": 44.239999999999995,
-    "trailing_pe": 16.66544108882304
+    "trailing_pe": 17.203887332412695
   },
   "weights": {
     "price_heat": 0.3,
@@ -39,45 +39,45 @@
   },
   "groups": {
     "price_heat": {
-      "score": 24.2,
+      "score": 24.0,
       "metrics": [
         {
           "name": "MU 3M Return",
-          "value": -0.22873071360845876,
+          "value": -0.20554002755984746,
           "score": 0.0,
           "source": "auto: Yahoo Finance chart API",
           "note": "Three-month momentum heat.",
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "refresh": "auto",
           "used_in_score": true
         },
         {
           "name": "Distance From 200DMA",
-          "value": -0.05738033378582352,
-          "score": 3.9,
+          "value": -0.028928224948588932,
+          "score": 6.5,
           "source": "auto: Yahoo Finance chart API",
           "note": "Price extension above long trend.",
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "refresh": "auto",
           "used_in_score": true
         },
         {
           "name": "Drawdown From 52W High",
-          "value": -0.39227682831154465,
-          "score": 87.2,
+          "value": -0.37264180892057874,
+          "score": 82.8,
           "source": "auto: Yahoo Finance chart API",
           "note": "Near-high prices leave less margin for disappointment.",
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "refresh": "auto",
           "used_in_score": true
         },
         {
           "name": "MU 1M Return",
-          "value": -0.11553750642776861,
-          "score": 5.7,
+          "value": -0.10992866645281874,
+          "score": 6.7,
           "source": "auto: Yahoo Finance chart API",
           "note": "Short-term acceleration heat.",
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "refresh": "auto",
           "used_in_score": true
         }
@@ -164,15 +164,15 @@
       ]
     },
     "peak_earnings_trap": {
-      "score": 88.4,
+      "score": 87.7,
       "metrics": [
         {
           "name": "Trailing GAAP P/E",
-          "value": 16.66544108882304,
-          "score": 67.9,
+          "value": 17.203887332412695,
+          "score": 65.9,
           "source": "auto: Yahoo Finance + SEC companyfacts",
           "note": "Low P/E becomes risky when it is paired with extreme margins and EPS surge, because it may reflect peak earnings.",
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "refresh": "auto",
           "used_in_score": true
         },
@@ -207,7 +207,7 @@
           "score": 41.4,
           "source": "dashboard: liquidity drain overlay",
           "note": "High-beta AI canaries become more fragile when the broader liquidity-drain overlay rises.",
-          "as_of": "2026-12-02",
+          "as_of": "2026-12-03",
           "refresh": "auto",
           "used_in_score": true
         }
