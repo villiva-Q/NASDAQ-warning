@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-05T03:40:52+00:00",
+  "generated_at": "2026-12-08T07:45:14+00:00",
   "market": "NASDAQ / QQQ",
   "manual_inputs": {
     "manual_inputs_updated_at": "2026-06-03",
     "manual_update_path": "Edit config/indicators.json, then run scripts/update_data.py or trigger the GitHub Actions workflow manually.",
     "manual_update_path_zh": "\u7f16\u8f91 config/indicators.json\uff0c\u7136\u540e\u8fd0\u884c scripts/update_data.py\uff0c\u6216\u5728 GitHub Actions \u4e2d\u624b\u52a8\u89e6\u53d1\u66f4\u65b0\u5de5\u4f5c\u6d41\u3002"
   },
-  "overall_score": 59.9,
+  "overall_score": 58.3,
   "status": "Yellow",
   "modules": {
-    "price_confirmation": 24.2,
+    "price_confirmation": 25.8,
     "finra_margin_slow": 99.2,
-    "daily_leverage_proxy": 81.3,
+    "daily_leverage_proxy": 67.9,
     "ai_fragility_overlay": 52.0
   },
   "score_policy": {
@@ -25,21 +25,21 @@
     }
   },
   "price": {
-    "latest": 654.4099731445312,
-    "latest_date": "2026-12-04",
-    "sma50": 698.297001953125,
-    "sma200": 684.3342193603515,
-    "return_1m": -0.05425253038548694,
-    "return_3m": -0.08883403575317417,
-    "return_6m": -0.06984967742288095,
-    "distance_50dma": -0.0628486570697604,
-    "distance_200dma": -0.04372753162013521,
-    "drawdown_from_52w_high": -0.13854882937207924,
+    "latest": 644.1599731445312,
+    "latest_date": "2026-12-07",
+    "sma50": 696.2902014160156,
+    "sma200": 684.5213021850586,
+    "return_1m": -0.004466447265218387,
+    "return_3m": -0.10235649009271552,
+    "return_6m": -0.09849617489960927,
+    "distance_50dma": -0.07486853637387025,
+    "distance_200dma": -0.05896285318176375,
+    "drawdown_from_52w_high": -0.15204170824204422,
     "range_52w": {
       "low": 557.086669921875,
       "high": 759.6599731445312
     },
-    "score": 24.231641717520827
+    "score": 25.78313606330558
   },
   "finra": {
     "month": "2026-10",
@@ -75,7 +75,7 @@
             "freshness": "fresh",
             "freshness_detail": {
               "status": "fresh",
-              "age_days": 66,
+              "age_days": 69,
               "cadence": "quarterly",
               "score": 100,
               "fresh_days": 135,
@@ -101,7 +101,7 @@
             "freshness": "fresh",
             "freshness_detail": {
               "status": "fresh",
-              "age_days": 66,
+              "age_days": 69,
               "cadence": "quarterly",
               "score": 100,
               "fresh_days": 135,
@@ -132,7 +132,7 @@
             "freshness": "stale",
             "freshness_detail": {
               "status": "stale",
-              "age_days": 157,
+              "age_days": 160,
               "cadence": "weekly",
               "score": 25,
               "fresh_days": 10,
@@ -158,7 +158,7 @@
             "freshness": "stale",
             "freshness_detail": {
               "status": "stale",
-              "age_days": 157,
+              "age_days": 160,
               "cadence": "weekly",
               "score": 25,
               "fresh_days": 10,
@@ -184,7 +184,7 @@
             "freshness": "stale",
             "freshness_detail": {
               "status": "stale",
-              "age_days": 156,
+              "age_days": 159,
               "cadence": "daily",
               "score": 25,
               "fresh_days": 5,
@@ -202,7 +202,7 @@
               "low": 0,
               "high": 50
             },
-            "as_of": "2026-12-04",
+            "as_of": "2026-12-07",
             "note": "Accepted SRF tranche amount in recent repo operations. Zero is an observed value when no SRF tranche is used.",
             "cadence": "daily",
             "refresh": "daily",
@@ -241,7 +241,7 @@
             "freshness": "stale",
             "freshness_detail": {
               "status": "stale",
-              "age_days": 173,
+              "age_days": 176,
               "cadence": "manual",
               "score": 25,
               "fresh_days": 45,
@@ -252,14 +252,14 @@
           },
           {
             "name": "Call Premium / Call Skew Proxy",
-            "value": -0.12945455333015604,
+            "value": -0.13185627570501063,
             "score": 0,
             "source": "auto-proxy: Cboe Daily Market Statistics",
             "range": {
               "low": -0.12,
               "high": 0.08
             },
-            "as_of": "2026-12-05",
+            "as_of": "2026-12-08",
             "note": "Index call-share minus equity call-share. This is a free volume proxy, not an IV-skew truth source.",
             "cadence": "daily",
             "refresh": "daily",
@@ -285,7 +285,7 @@
               "low": 0,
               "high": 1
             },
-            "as_of": "2026-12-05",
+            "as_of": "2026-12-08",
             "note": "Composite of SPX/SPXW call share and SPX/SPXW share of all Cboe option volume.",
             "cadence": "daily",
             "refresh": "daily",
@@ -1055,67 +1055,67 @@
         "sofr_rrp_spread_bp": 14.000000000000012,
         "sofr_rrp_spread_as_of": "2026-07-02",
         "srf_usage_usd_bn": 0.0,
-        "srf_usage_as_of": "2026-12-04",
+        "srf_usage_as_of": "2026-12-07",
         "source": "FRED CSV and New York Fed Markets API",
         "errors": {}
       },
       "options_mechanical_bid": {
-        "as_of": "2026-12-05",
+        "as_of": "2026-12-08",
         "spx_call_share": null,
         "spx_total_volume": null,
         "spx_share_of_all_volume": null,
-        "index_total_volume": 7309220.0,
-        "index_call_share": 0.48016997709741943,
-        "equity_call_share": 0.6096245304275755,
-        "call_skew_proxy": -0.12945455333015604,
+        "index_total_volume": 6687866.0,
+        "index_call_share": 0.49250583070892867,
+        "equity_call_share": 0.6243621064139393,
+        "call_skew_proxy": -0.13185627570501063,
         "products": {
           "SUM OF ALL PRODUCTS": {
-            "call_volume": 8045481.0,
-            "put_volume": 7301253.0,
-            "total_volume": 15346734.0,
-            "call_share": 0.524247113424915
+            "call_volume": 7022106.0,
+            "put_volume": 6459395.0,
+            "total_volume": 13481501.0,
+            "call_share": 0.5208697458836371
           },
           "INDEX OPTIONS": {
-            "call_volume": 3509668.0,
-            "put_volume": 3799552.0,
-            "total_volume": 7309220.0,
-            "call_share": 0.48016997709741943
+            "call_volume": 3293813.0,
+            "put_volume": 3394053.0,
+            "total_volume": 6687866.0,
+            "call_share": 0.49250583070892867
           },
           "EXCHANGE TRADED PRODUCTS": {
-            "call_volume": 1816058.0,
-            "put_volume": 1759606.0,
-            "total_volume": 3575664.0,
-            "call_share": 0.5078939184442386
+            "call_volume": 1567782.0,
+            "put_volume": 1767397.0,
+            "total_volume": 3335179.0,
+            "call_share": 0.47007431984909953
           },
           "EQUITY OPTIONS": {
-            "call_volume": 2718545.0,
-            "put_volume": 1740831.0,
-            "total_volume": 4459376.0,
-            "call_share": 0.6096245304275755
+            "call_volume": 2156513.0,
+            "put_volume": 1297433.0,
+            "total_volume": 3453946.0,
+            "call_share": 0.6243621064139393
           },
           "CBOE VOLATILITY INDEX (VIX)": {
-            "call_volume": 477076.0,
-            "put_volume": 206962.0,
-            "total_volume": 684038.0,
-            "call_share": 0.6974407854534397
+            "call_volume": 617500.0,
+            "put_volume": 410905.0,
+            "total_volume": 1028405.0,
+            "call_share": 0.600444377458297
           },
           "SPX + SPXW + SPXO": {
-            "call_volume": 2785890.0,
-            "put_volume": 3339665.0,
-            "total_volume": 6125555.0,
-            "call_share": 0.45479797340812383
+            "call_volume": 2458189.0,
+            "put_volume": 2755717.0,
+            "total_volume": 5213906.0,
+            "call_share": 0.4714678400416118
           },
           "OEX": {
             "call_volume": 1.0,
-            "put_volume": 3.0,
-            "total_volume": 4.0,
-            "call_share": 0.25
+            "put_volume": 0.0,
+            "total_volume": 1.0,
+            "call_share": 1.0
           },
           "MRUT": {
-            "call_volume": 87.0,
-            "put_volume": 101.0,
-            "total_volume": 188.0,
-            "call_share": 0.4627659574468085
+            "call_volume": 35.0,
+            "put_volume": 99.0,
+            "total_volume": 134.0,
+            "call_share": 0.26119402985074625
           },
           "MXEA": {
             "call_volume": 0.0,
@@ -1148,16 +1148,16 @@
             "call_share": null
           },
           "CBTX": {
-            "call_volume": 89.0,
-            "put_volume": 87.0,
-            "total_volume": 176.0,
-            "call_share": 0.5056818181818182
+            "call_volume": 255.0,
+            "put_volume": 287.0,
+            "total_volume": 542.0,
+            "call_share": 0.470479704797048
           },
           "MBTX": {
-            "call_volume": 2.0,
-            "put_volume": 44.0,
-            "total_volume": 46.0,
-            "call_share": 0.043478260869565216
+            "call_volume": 9.0,
+            "put_volume": 16.0,
+            "total_volume": 25.0,
+            "call_share": 0.36
           },
           "SPEQX": {
             "call_volume": 0.0,
@@ -1172,28 +1172,28 @@
             "call_share": null
           },
           "MGTN": {
-            "call_volume": 10.0,
+            "call_volume": 19.0,
             "put_volume": 8.0,
-            "total_volume": 18.0,
-            "call_share": 0.5555555555555556
+            "total_volume": 27.0,
+            "call_share": 0.7037037037037037
           },
           "MGTNW": {
-            "call_volume": 3246.0,
-            "put_volume": 92.0,
-            "total_volume": 3338.0,
-            "call_share": 0.9724385859796285
+            "call_volume": 3234.0,
+            "put_volume": 37.0,
+            "total_volume": 3271.0,
+            "call_share": 0.9886884744726383
           },
           "DJX": {
-            "call_volume": 133.0,
-            "put_volume": 401.0,
-            "total_volume": 534.0,
-            "call_share": 0.24906367041198502
+            "call_volume": 48.0,
+            "put_volume": 124.0,
+            "total_volume": 172.0,
+            "call_share": 0.27906976744186046
           },
           "DJXW": {
-            "call_volume": 859.0,
-            "put_volume": 13.0,
-            "total_volume": 872.0,
-            "call_share": 0.9850917431192661
+            "call_volume": 190.0,
+            "put_volume": 109.0,
+            "total_volume": 299.0,
+            "call_share": 0.6354515050167224
           },
           "XSPBX": {
             "call_volume": 0.0,
@@ -1202,10 +1202,10 @@
             "call_share": null
           },
           "XSPBW": {
-            "call_volume": 244.0,
-            "put_volume": 105.0,
-            "total_volume": 349.0,
-            "call_share": 0.6991404011461319
+            "call_volume": 108.0,
+            "put_volume": 102.0,
+            "total_volume": 210.0,
+            "call_share": 0.5142857142857142
           },
           "MRTBX": {
             "call_volume": 0.0,
@@ -1220,10 +1220,10 @@
             "call_share": null
           },
           "KPI BINARY OPTIONS": {
-            "call_volume": 1210.0,
-            "put_volume": 1264.0,
-            "total_volume": 2474.0,
-            "call_share": 0.4890864995957963
+            "call_volume": 3998.0,
+            "put_volume": 512.0,
+            "total_volume": 4510.0,
+            "call_share": 0.8864745011086475
           }
         },
         "source": "Cboe Daily Market Statistics page",
@@ -1233,18 +1233,18 @@
   },
   "micron_canary": {
     "available": true,
-    "as_of": "2026-12-04",
-    "score": 62.1,
+    "as_of": "2026-12-07",
+    "score": 64.3,
     "status": "Hot",
     "symbol": "MU",
     "price": {
-      "latest": 727.0800170898438,
-      "latest_date": "2026-12-04",
-      "return_1m": -0.08569843322397763,
-      "return_3m": -0.28467284646365054,
-      "distance_50dma": -0.14986186039090432,
-      "distance_200dma": -0.07416473995572914,
-      "drawdown_from_52w_high": -0.4006837223449953,
+      "latest": 678.1199951171875,
+      "latest_date": "2026-12-07",
+      "return_1m": 0.033105287990081056,
+      "return_3m": -0.3219495729228464,
+      "distance_50dma": -0.19954622904500108,
+      "distance_200dma": -0.13788219038730143,
+      "drawdown_from_52w_high": -0.441040405836317,
       "range_52w": {
         "high": 1213.1824951171875
       }
@@ -1261,7 +1261,7 @@
       "ttm_revenue": 90274000000.0,
       "ttm_net_income": 50469000000.0,
       "ttm_diluted_eps": 44.239999999999995,
-      "trailing_pe": 16.434900928793937
+      "trailing_pe": 15.32820965454764
     },
     "weights": {
       "price_heat": 0.3,
@@ -1272,45 +1272,45 @@
     },
     "groups": {
       "price_heat": {
-        "score": 25.5,
+        "score": 32.1,
         "metrics": [
           {
             "name": "MU 3M Return",
-            "value": -0.28467284646365054,
+            "value": -0.3219495729228464,
             "score": 0.0,
             "source": "auto: Yahoo Finance chart API",
             "note": "Three-month momentum heat.",
-            "as_of": "2026-12-04",
+            "as_of": "2026-12-07",
             "refresh": "auto",
             "used_in_score": true
           },
           {
             "name": "Distance From 200DMA",
-            "value": -0.07416473995572914,
-            "score": 2.3,
+            "value": -0.13788219038730143,
+            "score": 0.0,
             "source": "auto: Yahoo Finance chart API",
             "note": "Price extension above long trend.",
-            "as_of": "2026-12-04",
+            "as_of": "2026-12-07",
             "refresh": "auto",
             "used_in_score": true
           },
           {
             "name": "Drawdown From 52W High",
-            "value": -0.4006837223449953,
-            "score": 89.0,
+            "value": -0.441040405836317,
+            "score": 98.0,
             "source": "auto: Yahoo Finance chart API",
             "note": "Near-high prices leave less margin for disappointment.",
-            "as_of": "2026-12-04",
+            "as_of": "2026-12-07",
             "refresh": "auto",
             "used_in_score": true
           },
           {
             "name": "MU 1M Return",
-            "value": -0.08569843322397763,
-            "score": 10.7,
+            "value": 0.033105287990081056,
+            "score": 30.5,
             "source": "auto: Yahoo Finance chart API",
             "note": "Short-term acceleration heat.",
-            "as_of": "2026-12-04",
+            "as_of": "2026-12-07",
             "refresh": "auto",
             "used_in_score": true
           }
@@ -1397,15 +1397,15 @@
         ]
       },
       "peak_earnings_trap": {
-        "score": 88.7,
+        "score": 90.0,
         "metrics": [
           {
             "name": "Trailing GAAP P/E",
-            "value": 16.434900928793937,
-            "score": 68.8,
+            "value": 15.32820965454764,
+            "score": 72.9,
             "source": "auto: Yahoo Finance + SEC companyfacts",
             "note": "Low P/E becomes risky when it is paired with extreme margins and EPS surge, because it may reflect peak earnings.",
-            "as_of": "2026-12-04",
+            "as_of": "2026-12-07",
             "refresh": "auto",
             "used_in_score": true
           },
@@ -1440,7 +1440,7 @@
             "score": 41.4,
             "source": "dashboard: liquidity drain overlay",
             "note": "High-beta AI canaries become more fragile when the broader liquidity-drain overlay rises.",
-            "as_of": "2026-12-04",
+            "as_of": "2026-12-07",
             "refresh": "auto",
             "used_in_score": true
           }
@@ -1466,14 +1466,14 @@
     "price": [
       {
         "name": "QQQ Price Confirmation",
-        "value": 654.4099731445312,
-        "score": 24.231641717520827,
+        "value": 644.1599731445312,
+        "score": 25.78313606330558,
         "source": "auto: Yahoo Finance chart API",
         "range": {
           "low": "low risk",
           "high": "high risk"
         },
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-07",
         "note": "Composite of distance from 200DMA, 3M return, acceleration, and drawdown from 52-week high.",
         "refresh": "daily",
         "cadence": "daily",
@@ -1509,7 +1509,7 @@
         "freshness": "fresh",
         "freshness_detail": {
           "status": "fresh",
-          "age_days": 51,
+          "age_days": 54,
           "cadence": "monthly",
           "score": 100,
           "fresh_days": 75,
@@ -1522,14 +1522,14 @@
     "daily_leverage_proxy": [
       {
         "name": "QQQ Volume Percentile",
-        "value": 53018200.0,
-        "score": 68.25396825396825,
+        "value": 39286000.0,
+        "score": 39.285714285714285,
         "source": "auto: Yahoo Finance chart API",
         "range": {
           "low": "1Y low volume",
           "high": "1Y high volume"
         },
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-07",
         "note": "Daily QQQ volume percentile over the last 252 trading days.",
         "refresh": "daily",
         "cadence": "daily",
@@ -1548,14 +1548,14 @@
       },
       {
         "name": "TQQQ Volume Percentile",
-        "value": 110508300.0,
-        "score": 83.33333333333334,
+        "value": 87680800.0,
+        "score": 67.85714285714286,
         "source": "auto: Yahoo Finance chart API",
         "range": {
           "low": "1Y low volume",
           "high": "1Y high volume"
         },
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-07",
         "note": "Daily TQQQ volume percentile over the last 252 trading days.",
         "refresh": "daily",
         "cadence": "daily",
@@ -1574,14 +1574,14 @@
       },
       {
         "name": "TQQQ / QQQ Volume Ratio",
-        "value": 2.084346507425752,
-        "score": 92.46031746031747,
+        "value": 2.231858677391437,
+        "score": 96.42857142857143,
         "source": "auto: Yahoo Finance chart API",
         "range": {
           "low": "1Y low ratio",
           "high": "1Y high ratio"
         },
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-07",
         "note": "Leveraged ETF activity proxy relative to QQQ volume.",
         "refresh": "daily",
         "cadence": "daily",
@@ -1617,7 +1617,7 @@
         "freshness": "fresh",
         "freshness_detail": {
           "status": "fresh",
-          "age_days": 66,
+          "age_days": 69,
           "cadence": "quarterly",
           "score": 100,
           "fresh_days": 135,
@@ -1643,7 +1643,7 @@
         "freshness": "fresh",
         "freshness_detail": {
           "status": "fresh",
-          "age_days": 66,
+          "age_days": 69,
           "cadence": "quarterly",
           "score": 100,
           "fresh_days": 135,
@@ -1669,7 +1669,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 157,
+          "age_days": 160,
           "cadence": "weekly",
           "score": 25,
           "fresh_days": 10,
@@ -1695,7 +1695,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 157,
+          "age_days": 160,
           "cadence": "weekly",
           "score": 25,
           "fresh_days": 10,
@@ -1721,7 +1721,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 156,
+          "age_days": 159,
           "cadence": "daily",
           "score": 25,
           "fresh_days": 5,
@@ -1739,7 +1739,7 @@
           "low": 0,
           "high": 50
         },
-        "as_of": "2026-12-04",
+        "as_of": "2026-12-07",
         "note": "Accepted SRF tranche amount in recent repo operations. Zero is an observed value when no SRF tranche is used.",
         "cadence": "daily",
         "refresh": "daily",
@@ -1773,7 +1773,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 173,
+          "age_days": 176,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -1784,14 +1784,14 @@
       },
       {
         "name": "Call Premium / Call Skew Proxy",
-        "value": -0.12945455333015604,
+        "value": -0.13185627570501063,
         "score": 0,
         "source": "auto-proxy: Cboe Daily Market Statistics",
         "range": {
           "low": -0.12,
           "high": 0.08
         },
-        "as_of": "2026-12-05",
+        "as_of": "2026-12-08",
         "note": "Index call-share minus equity call-share. This is a free volume proxy, not an IV-skew truth source.",
         "cadence": "daily",
         "refresh": "daily",
@@ -1817,7 +1817,7 @@
           "low": 0,
           "high": 1
         },
-        "as_of": "2026-12-05",
+        "as_of": "2026-12-08",
         "note": "Composite of SPX/SPXW call share and SPX/SPXW share of all Cboe option volume.",
         "cadence": "daily",
         "refresh": "daily",
@@ -1855,7 +1855,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 185,
+          "age_days": 188,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -1881,7 +1881,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 185,
+          "age_days": 188,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -1907,7 +1907,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 185,
+          "age_days": 188,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -1935,7 +1935,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 185,
+          "age_days": 188,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -1961,7 +1961,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 185,
+          "age_days": 188,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -1987,7 +1987,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 185,
+          "age_days": 188,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -2015,7 +2015,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 185,
+          "age_days": 188,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -2041,7 +2041,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 185,
+          "age_days": 188,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -2069,7 +2069,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 204,
+          "age_days": 207,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -2095,7 +2095,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 204,
+          "age_days": 207,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -2121,7 +2121,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 204,
+          "age_days": 207,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -2149,7 +2149,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 185,
+          "age_days": 188,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -2175,7 +2175,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 185,
+          "age_days": 188,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -2188,16 +2188,10 @@
   },
   "warnings": [
     "FINRA margin leverage is in a historically high zone.",
-    "QQQ/TQQQ daily leverage proxy is elevated.",
     "Data confidence is below the preferred threshold; inspect manual and proxy inputs before acting.",
     "Some scoring inputs are stale or have unknown freshness; check the data quality panel."
   ],
   "history": [
-    {
-      "date": "2025-11-21",
-      "close": 587.3104858398438,
-      "volume": 103344200
-    },
     {
       "date": "2025-11-24",
       "close": 602.3299560546875,
@@ -2205,7 +2199,7 @@
     },
     {
       "date": "2025-11-25",
-      "close": 606.04248046875,
+      "close": 606.0425415039062,
       "volume": 57560900
     },
     {
@@ -2225,7 +2219,7 @@
     },
     {
       "date": "2025-12-02",
-      "close": 619.0912475585938,
+      "close": 619.0911865234375,
       "volume": 54541800
     },
     {
@@ -2235,22 +2229,22 @@
     },
     {
       "date": "2025-12-04",
-      "close": 620.02685546875,
+      "close": 620.0267944335938,
       "volume": 47067800
     },
     {
       "date": "2025-12-05",
-      "close": 622.5548706054688,
+      "close": 622.554931640625,
       "volume": 53614200
     },
     {
       "date": "2025-12-08",
-      "close": 621.360595703125,
+      "close": 621.3605346679688,
       "volume": 43462400
     },
     {
       "date": "2025-12-09",
-      "close": 622.126953125,
+      "close": 622.1268920898438,
       "volume": 37156000
     },
     {
@@ -2260,7 +2254,7 @@
     },
     {
       "date": "2025-12-11",
-      "close": 622.6544799804688,
+      "close": 622.654541015625,
       "volume": 58272800
     },
     {
@@ -2275,12 +2269,12 @@
     },
     {
       "date": "2025-12-16",
-      "close": 608.88916015625,
+      "close": 608.8890991210938,
       "volume": 55152800
     },
     {
       "date": "2025-12-17",
-      "close": 597.60205078125,
+      "close": 597.6021118164062,
       "volume": 70654300
     },
     {
@@ -2290,7 +2284,7 @@
     },
     {
       "date": "2025-12-19",
-      "close": 614.164306640625,
+      "close": 614.1643676757812,
       "volume": 60369800
     },
     {
@@ -2305,12 +2299,12 @@
     },
     {
       "date": "2025-12-24",
-      "close": 621.812255859375,
+      "close": 621.8123168945312,
       "volume": 18468700
     },
     {
       "date": "2025-12-26",
-      "close": 621.7724609375,
+      "close": 621.7723999023438,
       "volume": 28959800
     },
     {
@@ -2330,7 +2324,7 @@
     },
     {
       "date": "2026-01-02",
-      "close": 611.0389404296875,
+      "close": 611.0390014648438,
       "volume": 61859200
     },
     {
@@ -2415,17 +2409,17 @@
     },
     {
       "date": "2026-01-28",
-      "close": 631.0706787109375,
+      "close": 631.0707397460938,
       "volume": 50691700
     },
     {
       "date": "2026-01-29",
-      "close": 627.2935791015625,
+      "close": 627.2936401367188,
       "volume": 79944000
     },
     {
       "date": "2026-01-30",
-      "close": 619.7592163085938,
+      "close": 619.75927734375,
       "volume": 65650700
     },
     {
@@ -2440,12 +2434,12 @@
     },
     {
       "date": "2026-02-04",
-      "close": 603.6939086914062,
+      "close": 603.6939697265625,
       "volume": 81850700
     },
     {
       "date": "2026-02-05",
-      "close": 595.0036010742188,
+      "close": 595.003662109375,
       "volume": 89354500
     },
     {
@@ -2475,7 +2469,7 @@
     },
     {
       "date": "2026-02-13",
-      "close": 599.876953125,
+      "close": 599.8770141601562,
       "volume": 69237500
     },
     {
@@ -2485,17 +2479,17 @@
     },
     {
       "date": "2026-02-18",
-      "close": 603.73388671875,
+      "close": 603.7338256835938,
       "volume": 64250700
     },
     {
       "date": "2026-02-19",
-      "close": 601.421630859375,
+      "close": 601.4216918945312,
       "volume": 60960800
     },
     {
       "date": "2026-02-20",
-      "close": 606.7435302734375,
+      "close": 606.7435913085938,
       "volume": 74127300
     },
     {
@@ -2520,7 +2514,7 @@
     },
     {
       "date": "2026-02-27",
-      "close": 605.228759765625,
+      "close": 605.2286987304688,
       "volume": 68125200
     },
     {
@@ -2530,17 +2524,17 @@
     },
     {
       "date": "2026-03-03",
-      "close": 599.5380859375,
+      "close": 599.5381469726562,
       "volume": 97015500
     },
     {
       "date": "2026-03-04",
-      "close": 608.6769409179688,
+      "close": 608.677001953125,
       "volume": 70943900
     },
     {
       "date": "2026-03-05",
-      "close": 606.84326171875,
+      "close": 606.8432006835938,
       "volume": 89602400
     },
     {
@@ -2560,12 +2554,12 @@
     },
     {
       "date": "2026-03-11",
-      "close": 605.6273193359375,
+      "close": 605.6273803710938,
       "volume": 60114800
     },
     {
       "date": "2026-03-12",
-      "close": 595.2327880859375,
+      "close": 595.2328491210938,
       "volume": 71836600
     },
     {
@@ -3491,7 +3485,12 @@
     {
       "date": "2026-12-04",
       "close": 654.4099731445312,
-      "volume": 53018200
+      "volume": 53360600
+    },
+    {
+      "date": "2026-12-07",
+      "close": 644.1599731445312,
+      "volume": 39286000
     }
   ],
   "notes": [
@@ -3519,56 +3518,56 @@
           "source": "auto: FRED WRESBAL / Federal Reserve H.4.1",
           "freshness": "stale",
           "as_of": "2026-07-01",
-          "age_days": 157
+          "age_days": 160
         },
         {
           "name": "Treasury General Account",
           "source": "auto: FRED WTREGEN / Treasury General Account",
           "freshness": "stale",
           "as_of": "2026-07-01",
-          "age_days": 157
+          "age_days": 160
         },
         {
           "name": "SOFR - ON RRP Spread",
           "source": "auto: FRED SOFR minus RRPONTSYAWARD",
           "freshness": "stale",
           "as_of": "2026-07-02",
-          "age_days": 156
+          "age_days": 159
         },
         {
           "name": "0DTE Stress Share",
           "source": "manual: Cboe / video transcript snapshot",
           "freshness": "stale",
           "as_of": "2026-06",
-          "age_days": 173
+          "age_days": 176
         },
         {
           "name": "Bank Reserves",
           "source": "auto: FRED WRESBAL / Federal Reserve H.4.1",
           "freshness": "stale",
           "as_of": "2026-07-01",
-          "age_days": 157
+          "age_days": 160
         },
         {
           "name": "Treasury General Account",
           "source": "auto: FRED WTREGEN / Treasury General Account",
           "freshness": "stale",
           "as_of": "2026-07-01",
-          "age_days": 157
+          "age_days": 160
         },
         {
           "name": "SOFR - ON RRP Spread",
           "source": "auto: FRED SOFR minus RRPONTSYAWARD",
           "freshness": "stale",
           "as_of": "2026-07-02",
-          "age_days": 156
+          "age_days": 159
         },
         {
           "name": "0DTE Stress Share",
           "source": "manual: Cboe / video transcript snapshot",
           "freshness": "stale",
           "as_of": "2026-06",
-          "age_days": 173
+          "age_days": 176
         }
       ],
       "low_confidence_used": [
