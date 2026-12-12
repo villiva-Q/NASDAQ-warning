@@ -1,60 +1,60 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "spx_call_share": null,
   "spx_total_volume": null,
   "spx_share_of_all_volume": null,
-  "index_total_volume": 8440554.0,
-  "index_call_share": 0.5136395075489121,
-  "equity_call_share": 0.6118259057601274,
-  "call_skew_proxy": -0.09818639821121533,
+  "index_total_volume": 7712847.0,
+  "index_call_share": 0.4749728602162081,
+  "equity_call_share": 0.6311849440227482,
+  "call_skew_proxy": -0.15621208380654006,
   "products": {
     "SUM OF ALL PRODUCTS": {
-      "call_volume": 8752711.0,
-      "put_volume": 7265792.0,
-      "total_volume": 16018503.0,
-      "call_share": 0.5464125455418649
+      "call_volume": 8119249.0,
+      "put_volume": 7387233.0,
+      "total_volume": 15506482.0,
+      "call_share": 0.5236035485031356
     },
     "INDEX OPTIONS": {
-      "call_volume": 4335402.0,
-      "put_volume": 4105152.0,
-      "total_volume": 8440554.0,
-      "call_share": 0.5136395075489121
+      "call_volume": 3663393.0,
+      "put_volume": 4049454.0,
+      "total_volume": 7712847.0,
+      "call_share": 0.4749728602162081
     },
     "EXCHANGE TRADED PRODUCTS": {
-      "call_volume": 2169735.0,
-      "put_volume": 1741097.0,
-      "total_volume": 3910832.0,
-      "call_share": 0.5548013824168361
+      "call_volume": 1683335.0,
+      "put_volume": 1719823.0,
+      "total_volume": 3403158.0,
+      "call_share": 0.49463909697992275
     },
     "EQUITY OPTIONS": {
-      "call_volume": 2230311.0,
-      "put_volume": 1415025.0,
-      "total_volume": 3645336.0,
-      "call_share": 0.6118259057601274
+      "call_volume": 2767123.0,
+      "put_volume": 1616890.0,
+      "total_volume": 4384013.0,
+      "call_share": 0.6311849440227482
     },
     "CBOE VOLATILITY INDEX (VIX)": {
-      "call_volume": 884051.0,
-      "put_volume": 594826.0,
-      "total_volume": 1478877.0,
-      "call_share": 0.5977853465839282
+      "call_volume": 691326.0,
+      "put_volume": 396433.0,
+      "total_volume": 1087759.0,
+      "call_share": 0.6355507056250511
     },
     "SPX + SPXW + SPXO": {
-      "call_volume": 3145007.0,
-      "put_volume": 3195173.0,
-      "total_volume": 6340180.0,
-      "call_share": 0.4960438031727806
+      "call_volume": 2694719.0,
+      "put_volume": 3358994.0,
+      "total_volume": 6053713.0,
+      "call_share": 0.44513491141717487
     },
     "OEX": {
       "call_volume": 0.0,
-      "put_volume": 5.0,
-      "total_volume": 5.0,
+      "put_volume": 1.0,
+      "total_volume": 1.0,
       "call_share": 0.0
     },
     "MRUT": {
       "call_volume": 31.0,
-      "put_volume": 109.0,
-      "total_volume": 140.0,
-      "call_share": 0.22142857142857142
+      "put_volume": 37.0,
+      "total_volume": 68.0,
+      "call_share": 0.45588235294117646
     },
     "MXEA": {
       "call_volume": 0.0,
@@ -87,15 +87,15 @@
       "call_share": null
     },
     "CBTX": {
-      "call_volume": 3.0,
-      "put_volume": 22.0,
-      "total_volume": 25.0,
-      "call_share": 0.12
+      "call_volume": 1.0,
+      "put_volume": 33.0,
+      "total_volume": 34.0,
+      "call_share": 0.029411764705882353
     },
     "MBTX": {
       "call_volume": 0.0,
-      "put_volume": 6.0,
-      "total_volume": 6.0,
+      "put_volume": 39.0,
+      "total_volume": 39.0,
       "call_share": 0.0
     },
     "SPEQX": {
@@ -111,28 +111,28 @@
       "call_share": null
     },
     "MGTN": {
-      "call_volume": 12.0,
-      "put_volume": 13.0,
-      "total_volume": 25.0,
-      "call_share": 0.48
+      "call_volume": 8.0,
+      "put_volume": 18.0,
+      "total_volume": 26.0,
+      "call_share": 0.3076923076923077
     },
     "MGTNW": {
-      "call_volume": 1127.0,
-      "put_volume": 161.0,
-      "total_volume": 1288.0,
-      "call_share": 0.875
+      "call_volume": 2172.0,
+      "put_volume": 38.0,
+      "total_volume": 2210.0,
+      "call_share": 0.9828054298642533
     },
     "DJX": {
-      "call_volume": 1108.0,
-      "put_volume": 566.0,
-      "total_volume": 1674.0,
-      "call_share": 0.6618876941457587
+      "call_volume": 92.0,
+      "put_volume": 561.0,
+      "total_volume": 653.0,
+      "call_share": 0.14088820826952528
     },
     "DJXW": {
-      "call_volume": 89.0,
-      "put_volume": 55.0,
-      "total_volume": 144.0,
-      "call_share": 0.6180555555555556
+      "call_volume": 111.0,
+      "put_volume": 72.0,
+      "total_volume": 183.0,
+      "call_share": 0.6065573770491803
     },
     "XSPBX": {
       "call_volume": 0.0,
@@ -141,10 +141,10 @@
       "call_share": null
     },
     "XSPBW": {
-      "call_volume": 402.0,
-      "put_volume": 43.0,
-      "total_volume": 445.0,
-      "call_share": 0.903370786516854
+      "call_volume": 70.0,
+      "put_volume": 397.0,
+      "total_volume": 467.0,
+      "call_share": 0.14989293361884368
     },
     "MRTBX": {
       "call_volume": 0.0,
@@ -159,10 +159,10 @@
       "call_share": null
     },
     "KPI BINARY OPTIONS": {
-      "call_volume": 17263.0,
-      "put_volume": 4518.0,
-      "total_volume": 21781.0,
-      "call_share": 0.7925715072769846
+      "call_volume": 5398.0,
+      "put_volume": 1066.0,
+      "total_volume": 6464.0,
+      "call_share": 0.8350866336633663
     }
   },
   "source": "Cboe Daily Market Statistics page",
