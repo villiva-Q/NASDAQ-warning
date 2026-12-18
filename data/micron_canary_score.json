@@ -10,7 +10,7 @@
     "return_1m": 0.11511495681309936,
     "return_3m": -0.17962541310598246,
     "distance_50dma": 0.0010080209682405972,
-    "distance_200dma": 0.0048486557744766845,
+    "distance_200dma": 0.0048486517391372885,
     "drawdown_from_52w_high": -0.33910192303764264,
     "range_52w": {
       "high": 1213.1824951171875
@@ -53,7 +53,7 @@
         },
         {
           "name": "Distance From 200DMA",
-          "value": 0.0048486557744766845,
+          "value": 0.0048486517391372885,
           "score": 9.5,
           "source": "auto: Yahoo Finance chart API",
           "note": "Price extension above long trend.",
