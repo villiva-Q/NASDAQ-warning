@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:38:51+00:00",
+  "generated_at": "2026-12-26T02:25:39+00:00",
   "market": "NASDAQ / QQQ",
   "manual_inputs": {
     "manual_inputs_updated_at": "2026-06-03",
@@ -28,18 +28,18 @@
     "latest": 680.8400268554688,
     "latest_date": "2026-12-24",
     "sma50": 671.7640905761718,
-    "sma200": 686.6288107299805,
+    "sma200": 686.6288122558594,
     "return_1m": 0.0688422089688443,
     "return_3m": -0.08391109270062891,
     "return_6m": -0.03365957951839271,
     "distance_50dma": 0.013510600531672523,
-    "distance_200dma": -0.008430732564742582,
+    "distance_200dma": -0.008430734768283488,
     "drawdown_from_52w_high": -0.10219278131279386,
     "range_52w": {
       "low": 556.1162109375,
       "high": 758.3365478515625
     },
-    "score": 20.00136360703165
+    "score": 20.00136344963587
   },
   "finra": {
     "month": "2026-11",
@@ -75,7 +75,7 @@
             "freshness": "fresh",
             "freshness_detail": {
               "status": "fresh",
-              "age_days": 86,
+              "age_days": 87,
               "cadence": "quarterly",
               "score": 100,
               "fresh_days": 135,
@@ -101,7 +101,7 @@
             "freshness": "fresh",
             "freshness_detail": {
               "status": "fresh",
-              "age_days": 86,
+              "age_days": 87,
               "cadence": "quarterly",
               "score": 100,
               "fresh_days": 135,
@@ -132,7 +132,7 @@
             "freshness": "stale",
             "freshness_detail": {
               "status": "stale",
-              "age_days": 177,
+              "age_days": 178,
               "cadence": "weekly",
               "score": 25,
               "fresh_days": 10,
@@ -158,7 +158,7 @@
             "freshness": "stale",
             "freshness_detail": {
               "status": "stale",
-              "age_days": 177,
+              "age_days": 178,
               "cadence": "weekly",
               "score": 25,
               "fresh_days": 10,
@@ -184,7 +184,7 @@
             "freshness": "stale",
             "freshness_detail": {
               "status": "stale",
-              "age_days": 176,
+              "age_days": 177,
               "cadence": "daily",
               "score": 25,
               "fresh_days": 5,
@@ -210,7 +210,7 @@
             "freshness": "fresh",
             "freshness_detail": {
               "status": "fresh",
-              "age_days": 1,
+              "age_days": 2,
               "cadence": "daily",
               "score": 100,
               "fresh_days": 5,
@@ -241,7 +241,7 @@
             "freshness": "stale",
             "freshness_detail": {
               "status": "stale",
-              "age_days": 193,
+              "age_days": 194,
               "cadence": "manual",
               "score": 25,
               "fresh_days": 45,
@@ -259,7 +259,7 @@
               "low": -0.12,
               "high": 0.08
             },
-            "as_of": "2026-12-25",
+            "as_of": "2026-12-26",
             "note": "Index call-share minus equity call-share. This is a free volume proxy, not an IV-skew truth source.",
             "cadence": "daily",
             "refresh": "daily",
@@ -285,7 +285,7 @@
               "low": 0,
               "high": 1
             },
-            "as_of": "2026-12-25",
+            "as_of": "2026-12-26",
             "note": "Composite of SPX/SPXW call share and SPX/SPXW share of all Cboe option volume.",
             "cadence": "daily",
             "refresh": "daily",
@@ -1060,7 +1060,7 @@
         "errors": {}
       },
       "options_mechanical_bid": {
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-26",
         "spx_call_share": null,
         "spx_total_volume": null,
         "spx_share_of_all_volume": null,
@@ -1466,7 +1466,7 @@
       {
         "name": "QQQ Price Confirmation",
         "value": 680.8400268554688,
-        "score": 20.00136360703165,
+        "score": 20.00136344963587,
         "source": "auto: Yahoo Finance chart API",
         "range": {
           "low": "low risk",
@@ -1480,7 +1480,7 @@
         "freshness": "fresh",
         "freshness_detail": {
           "status": "fresh",
-          "age_days": 1,
+          "age_days": 2,
           "cadence": "daily",
           "score": 100,
           "fresh_days": 5,
@@ -1508,7 +1508,7 @@
         "freshness": "fresh",
         "freshness_detail": {
           "status": "fresh",
-          "age_days": 40,
+          "age_days": 41,
           "cadence": "monthly",
           "score": 100,
           "fresh_days": 75,
@@ -1536,7 +1536,7 @@
         "freshness": "fresh",
         "freshness_detail": {
           "status": "fresh",
-          "age_days": 1,
+          "age_days": 2,
           "cadence": "daily",
           "score": 100,
           "fresh_days": 5,
@@ -1562,7 +1562,7 @@
         "freshness": "fresh",
         "freshness_detail": {
           "status": "fresh",
-          "age_days": 1,
+          "age_days": 2,
           "cadence": "daily",
           "score": 100,
           "fresh_days": 5,
@@ -1588,7 +1588,7 @@
         "freshness": "fresh",
         "freshness_detail": {
           "status": "fresh",
-          "age_days": 1,
+          "age_days": 2,
           "cadence": "daily",
           "score": 100,
           "fresh_days": 5,
@@ -1616,7 +1616,7 @@
         "freshness": "fresh",
         "freshness_detail": {
           "status": "fresh",
-          "age_days": 86,
+          "age_days": 87,
           "cadence": "quarterly",
           "score": 100,
           "fresh_days": 135,
@@ -1642,7 +1642,7 @@
         "freshness": "fresh",
         "freshness_detail": {
           "status": "fresh",
-          "age_days": 86,
+          "age_days": 87,
           "cadence": "quarterly",
           "score": 100,
           "fresh_days": 135,
@@ -1668,7 +1668,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 177,
+          "age_days": 178,
           "cadence": "weekly",
           "score": 25,
           "fresh_days": 10,
@@ -1694,7 +1694,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 177,
+          "age_days": 178,
           "cadence": "weekly",
           "score": 25,
           "fresh_days": 10,
@@ -1720,7 +1720,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 176,
+          "age_days": 177,
           "cadence": "daily",
           "score": 25,
           "fresh_days": 5,
@@ -1746,7 +1746,7 @@
         "freshness": "fresh",
         "freshness_detail": {
           "status": "fresh",
-          "age_days": 1,
+          "age_days": 2,
           "cadence": "daily",
           "score": 100,
           "fresh_days": 5,
@@ -1772,7 +1772,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 193,
+          "age_days": 194,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -1790,7 +1790,7 @@
           "low": -0.12,
           "high": 0.08
         },
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-26",
         "note": "Index call-share minus equity call-share. This is a free volume proxy, not an IV-skew truth source.",
         "cadence": "daily",
         "refresh": "daily",
@@ -1816,7 +1816,7 @@
           "low": 0,
           "high": 1
         },
-        "as_of": "2026-12-25",
+        "as_of": "2026-12-26",
         "note": "Composite of SPX/SPXW call share and SPX/SPXW share of all Cboe option volume.",
         "cadence": "daily",
         "refresh": "daily",
@@ -1854,7 +1854,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 205,
+          "age_days": 206,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -1880,7 +1880,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 205,
+          "age_days": 206,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -1906,7 +1906,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 205,
+          "age_days": 206,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -1934,7 +1934,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 205,
+          "age_days": 206,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -1960,7 +1960,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 205,
+          "age_days": 206,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -1986,7 +1986,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 205,
+          "age_days": 206,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -2014,7 +2014,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 205,
+          "age_days": 206,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -2040,7 +2040,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 205,
+          "age_days": 206,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -2068,7 +2068,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 224,
+          "age_days": 225,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -2094,7 +2094,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 224,
+          "age_days": 225,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -2120,7 +2120,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 224,
+          "age_days": 225,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -2148,7 +2148,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 205,
+          "age_days": 206,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -2174,7 +2174,7 @@
         "freshness": "stale",
         "freshness_detail": {
           "status": "stale",
-          "age_days": 205,
+          "age_days": 206,
           "cadence": "manual",
           "score": 25,
           "fresh_days": 45,
@@ -2193,7 +2193,7 @@
   "history": [
     {
       "date": "2025-12-12",
-      "close": 609.6864624023438,
+      "close": 609.6863403320312,
       "volume": 75158700
     },
     {
@@ -2203,17 +2203,17 @@
     },
     {
       "date": "2025-12-16",
-      "close": 607.8283081054688,
+      "close": 607.8284301757812,
       "volume": 55152800
     },
     {
       "date": "2025-12-17",
-      "close": 596.5609741210938,
+      "close": 596.56103515625,
       "volume": 70654300
     },
     {
       "date": "2025-12-18",
-      "close": 605.2052001953125,
+      "close": 605.2052612304688,
       "volume": 78875800
     },
     {
@@ -2223,7 +2223,7 @@
     },
     {
       "date": "2025-12-22",
-      "close": 616.033203125,
+      "close": 616.0332641601562,
       "volume": 43703100
     },
     {
@@ -2258,7 +2258,7 @@
     },
     {
       "date": "2026-01-02",
-      "close": 609.9744873046875,
+      "close": 609.9744262695312,
       "volume": 61859200
     },
     {
@@ -2283,12 +2283,12 @@
     },
     {
       "date": "2026-01-09",
-      "close": 623.43505859375,
+      "close": 623.4351196289062,
       "volume": 49688700
     },
     {
       "date": "2026-01-12",
-      "close": 623.9523315429688,
+      "close": 623.952392578125,
       "volume": 37388700
     },
     {
@@ -2318,22 +2318,22 @@
     },
     {
       "date": "2026-01-21",
-      "close": 613.1182861328125,
+      "close": 613.1183471679688,
       "volume": 79837900
     },
     {
       "date": "2026-01-22",
-      "close": 617.5752563476562,
+      "close": 617.5753173828125,
       "volume": 42254800
     },
     {
       "date": "2026-01-23",
-      "close": 619.525146484375,
+      "close": 619.5252075195312,
       "volume": 43645800
     },
     {
       "date": "2026-01-26",
-      "close": 622.2511596679688,
+      "close": 622.251220703125,
       "volume": 35983000
     },
     {
@@ -2343,7 +2343,7 @@
     },
     {
       "date": "2026-01-28",
-      "close": 629.9713134765625,
+      "close": 629.9713745117188,
       "volume": 50691700
     },
     {
@@ -2353,32 +2353,32 @@
     },
     {
       "date": "2026-01-30",
-      "close": 618.6795043945312,
+      "close": 618.6795654296875,
       "volume": 65650700
     },
     {
       "date": "2026-02-02",
-      "close": 622.927734375,
+      "close": 622.9276123046875,
       "volume": 49020300
     },
     {
       "date": "2026-02-03",
-      "close": 613.3570556640625,
+      "close": 613.3569946289062,
       "volume": 81234000
     },
     {
       "date": "2026-02-04",
-      "close": 602.6422119140625,
+      "close": 602.6422729492188,
       "volume": 81850700
     },
     {
       "date": "2026-02-05",
-      "close": 593.967041015625,
+      "close": 593.9669799804688,
       "volume": 89354500
     },
     {
       "date": "2026-02-06",
-      "close": 606.5222778320312,
+      "close": 606.5223388671875,
       "volume": 78019300
     },
     {
@@ -2388,7 +2388,7 @@
     },
     {
       "date": "2026-02-10",
-      "close": 608.3328857421875,
+      "close": 608.3329467773438,
       "volume": 53938900
     },
     {
@@ -2398,7 +2398,7 @@
     },
     {
       "date": "2026-02-12",
-      "close": 597.5584716796875,
+      "close": 597.5585327148438,
       "volume": 81378900
     },
     {
@@ -2408,32 +2408,32 @@
     },
     {
       "date": "2026-02-17",
-      "close": 598.215087890625,
+      "close": 598.2151489257812,
       "volume": 69013800
     },
     {
       "date": "2026-02-18",
-      "close": 602.6820678710938,
+      "close": 602.6820068359375,
       "volume": 64250700
     },
     {
       "date": "2026-02-19",
-      "close": 600.3739013671875,
+      "close": 600.3739624023438,
       "volume": 60960800
     },
     {
       "date": "2026-02-20",
-      "close": 605.6865234375,
+      "close": 605.6865844726562,
       "volume": 74127300
     },
     {
       "date": "2026-02-23",
-      "close": 598.324462890625,
+      "close": 598.3245239257812,
       "volume": 63859100
     },
     {
       "date": "2026-02-24",
-      "close": 604.7514038085938,
+      "close": 604.75146484375,
       "volume": 55023700
     },
     {
@@ -2458,37 +2458,37 @@
     },
     {
       "date": "2026-03-03",
-      "close": 598.49365234375,
+      "close": 598.4937133789062,
       "volume": 97015500
     },
     {
       "date": "2026-03-04",
-      "close": 607.6165771484375,
+      "close": 607.6166381835938,
       "volume": 70943900
     },
     {
       "date": "2026-03-05",
-      "close": 605.7860717773438,
+      "close": 605.7860107421875,
       "volume": 89602400
     },
     {
       "date": "2026-03-06",
-      "close": 596.6729736328125,
+      "close": 596.6730346679688,
       "volume": 86302300
     },
     {
       "date": "2026-03-09",
-      "close": 604.6419677734375,
+      "close": 604.6420288085938,
       "volume": 93068200
     },
     {
       "date": "2026-03-10",
-      "close": 604.6519165039062,
+      "close": 604.6519775390625,
       "volume": 64078900
     },
     {
       "date": "2026-03-11",
-      "close": 604.572265625,
+      "close": 604.5723266601562,
       "volume": 60114800
     },
     {
@@ -2508,7 +2508,7 @@
     },
     {
       "date": "2026-03-17",
-      "close": 600.2147827148438,
+      "close": 600.21484375,
       "volume": 47106600
     },
     {
@@ -2528,17 +2528,17 @@
     },
     {
       "date": "2026-03-23",
-      "close": 585.720947265625,
+      "close": 585.7210083007812,
       "volume": 89936100
     },
     {
       "date": "2026-03-24",
-      "close": 581.716552734375,
+      "close": 581.7164916992188,
       "volume": 57750900
     },
     {
       "date": "2026-03-25",
-      "close": 585.5416259765625,
+      "close": 585.5416870117188,
       "volume": 60475500
     },
     {
@@ -2548,7 +2548,7 @@
     },
     {
       "date": "2026-03-27",
-      "close": 560.3995361328125,
+      "close": 560.3994750976562,
       "volume": 82702200
     },
     {
@@ -2563,7 +2563,7 @@
     },
     {
       "date": "2026-04-01",
-      "close": 582.0452270507812,
+      "close": 582.0452880859375,
       "volume": 79435100
     },
     {
@@ -2573,12 +2573,12 @@
     },
     {
       "date": "2026-04-06",
-      "close": 586.2190551757812,
+      "close": 586.218994140625,
       "volume": 35108500
     },
     {
       "date": "2026-04-07",
-      "close": 586.3086547851562,
+      "close": 586.3087158203125,
       "volume": 49948200
     },
     {
@@ -2598,12 +2598,12 @@
     },
     {
       "date": "2026-04-13",
-      "close": 614.9970092773438,
+      "close": 614.9971313476562,
       "volume": 32972100
     },
     {
       "date": "2026-04-14",
-      "close": 626.16357421875,
+      "close": 626.1635131835938,
       "volume": 49921100
     },
     {
@@ -2623,32 +2623,32 @@
     },
     {
       "date": "2026-04-20",
-      "close": 644.2830810546875,
+      "close": 644.2830200195312,
       "volume": 37138500
     },
     {
       "date": "2026-04-21",
-      "close": 641.8325805664062,
+      "close": 641.8326416015625,
       "volume": 39580500
     },
     {
       "date": "2026-04-22",
-      "close": 652.5708618164062,
+      "close": 652.57080078125,
       "volume": 37368400
     },
     {
       "date": "2026-04-23",
-      "close": 648.8951416015625,
+      "close": 648.8950805664062,
       "volume": 40099800
     },
     {
       "date": "2026-04-24",
-      "close": 661.306884765625,
+      "close": 661.3068237304688,
       "volume": 45563100
     },
     {
       "date": "2026-04-27",
-      "close": 661.655517578125,
+      "close": 661.6554565429688,
       "volume": 32717000
     },
     {
@@ -2668,7 +2668,7 @@
     },
     {
       "date": "2026-05-01",
-      "close": 671.5370483398438,
+      "close": 671.537109375,
       "volume": 39172600
     },
     {
@@ -2708,7 +2708,7 @@
     },
     {
       "date": "2026-05-13",
-      "close": 711.9398193359375,
+      "close": 711.9398803710938,
       "volume": 40012500
     },
     {
@@ -2718,7 +2718,7 @@
     },
     {
       "date": "2026-05-15",
-      "close": 706.1822509765625,
+      "close": 706.1821899414062,
       "volume": 51792700
     },
     {
@@ -2733,7 +2733,7 @@
     },
     {
       "date": "2026-05-20",
-      "close": 710.3859252929688,
+      "close": 710.3858642578125,
       "volume": 36779200
     },
     {
@@ -2748,32 +2748,32 @@
     },
     {
       "date": "2026-05-26",
-      "close": 727.4495849609375,
+      "close": 727.449462890625,
       "volume": 34254700
     },
     {
       "date": "2026-05-27",
-      "close": 726.6227416992188,
+      "close": 726.6226806640625,
       "volume": 35148700
     },
     {
       "date": "2026-05-28",
-      "close": 732.7488403320312,
+      "close": 732.7489013671875,
       "volume": 32840000
     },
     {
       "date": "2026-05-29",
-      "close": 735.4483642578125,
+      "close": 735.4483032226562,
       "volume": 37541700
     },
     {
       "date": "2026-06-01",
-      "close": 739.8612060546875,
+      "close": 739.8611450195312,
       "volume": 33890600
     },
     {
       "date": "2026-06-02",
-      "close": 743.2679443359375,
+      "close": 743.2678833007812,
       "volume": 30085200
     },
     {
@@ -2788,32 +2788,32 @@
     },
     {
       "date": "2026-06-05",
-      "close": 702.3272705078125,
+      "close": 702.3272094726562,
       "volume": 99606600
     },
     {
       "date": "2026-06-08",
-      "close": 713.2945556640625,
+      "close": 713.2946166992188,
       "volume": 47401500
     },
     {
       "date": "2026-06-09",
-      "close": 705.0864868164062,
+      "close": 705.0865478515625,
       "volume": 91932200
     },
     {
       "date": "2026-06-10",
-      "close": 691.0013427734375,
+      "close": 691.0012817382812,
       "volume": 65334300
     },
     {
       "date": "2026-06-11",
-      "close": 714.3404541015625,
+      "close": 714.3405151367188,
       "volume": 71798900
     },
     {
       "date": "2026-06-12",
-      "close": 718.5441284179688,
+      "close": 718.544189453125,
       "volume": 51168400
     },
     {
@@ -2828,7 +2828,7 @@
     },
     {
       "date": "2026-06-17",
-      "close": 719.7095947265625,
+      "close": 719.7096557617188,
       "volume": 51669300
     },
     {
@@ -2843,7 +2843,7 @@
     },
     {
       "date": "2026-06-23",
-      "close": 711.6651611328125,
+      "close": 711.6652221679688,
       "volume": 53354200
     },
     {
@@ -2863,7 +2863,7 @@
     },
     {
       "date": "2026-06-29",
-      "close": 722.0662231445312,
+      "close": 722.066162109375,
       "volume": 44939100
     },
     {
@@ -2893,12 +2893,12 @@
     },
     {
       "date": "2026-07-08",
-      "close": 709.4613037109375,
+      "close": 709.4613647460938,
       "volume": 35603200
     },
     {
       "date": "2026-07-09",
-      "close": 721.2683715820312,
+      "close": 721.2684326171875,
       "volume": 33654700
     },
     {
@@ -2908,7 +2908,7 @@
     },
     {
       "date": "2026-07-13",
-      "close": 709.760498046875,
+      "close": 709.7604370117188,
       "volume": 36552400
     },
     {
@@ -2948,7 +2948,7 @@
     },
     {
       "date": "2026-07-23",
-      "close": 690.0354614257812,
+      "close": 690.0355224609375,
       "volume": 44028600
     },
     {
@@ -2958,7 +2958,7 @@
     },
     {
       "date": "2026-07-27",
-      "close": 680.2228393554688,
+      "close": 680.222900390625,
       "volume": 42681500
     },
     {
@@ -2983,12 +2983,12 @@
     },
     {
       "date": "2026-08-03",
-      "close": 698.1229248046875,
+      "close": 698.1229858398438,
       "volume": 44965100
     },
     {
       "date": "2026-08-04",
-      "close": 721.8367309570312,
+      "close": 721.8367919921875,
       "volume": 59778600
     },
     {
@@ -3008,22 +3008,22 @@
     },
     {
       "date": "2026-08-10",
-      "close": 718.8650512695312,
+      "close": 718.8651123046875,
       "volume": 26243200
     },
     {
       "date": "2026-08-11",
-      "close": 716.4517822265625,
+      "close": 716.4518432617188,
       "volume": 29286100
     },
     {
       "date": "2026-08-12",
-      "close": 721.6871948242188,
+      "close": 721.687255859375,
       "volume": 29066000
     },
     {
       "date": "2026-08-13",
-      "close": 730.0339965820312,
+      "close": 730.033935546875,
       "volume": 31599700
     },
     {
@@ -3043,7 +3043,7 @@
     },
     {
       "date": "2026-08-19",
-      "close": 714.0884399414062,
+      "close": 714.08837890625,
       "volume": 35801700
     },
     {
@@ -3053,7 +3053,7 @@
     },
     {
       "date": "2026-08-21",
-      "close": 711.4557495117188,
+      "close": 711.455810546875,
       "volume": 33399400
     },
     {
@@ -3068,12 +3068,12 @@
     },
     {
       "date": "2026-08-26",
-      "close": 709.3914794921875,
+      "close": 709.3915405273438,
       "volume": 20392400
     },
     {
       "date": "2026-08-27",
-      "close": 719.1043701171875,
+      "close": 719.1044311523438,
       "volume": 28723500
     },
     {
@@ -3098,12 +3098,12 @@
     },
     {
       "date": "2026-09-03",
-      "close": 715.6740112304688,
+      "close": 715.6739501953125,
       "volume": 29449800
     },
     {
       "date": "2026-09-04",
-      "close": 716.96044921875,
+      "close": 716.9603881835938,
       "volume": 32871100
     },
     {
@@ -3113,7 +3113,7 @@
     },
     {
       "date": "2026-09-09",
-      "close": 714.3177490234375,
+      "close": 714.3178100585938,
       "volume": 26763400
     },
     {
@@ -3517,56 +3517,56 @@
           "source": "auto: FRED WRESBAL / Federal Reserve H.4.1",
           "freshness": "stale",
           "as_of": "2026-07-01",
-          "age_days": 177
+          "age_days": 178
         },
         {
           "name": "Treasury General Account",
           "source": "auto: FRED WTREGEN / Treasury General Account",
           "freshness": "stale",
           "as_of": "2026-07-01",
-          "age_days": 177
+          "age_days": 178
         },
         {
           "name": "SOFR - ON RRP Spread",
           "source": "auto: FRED SOFR minus RRPONTSYAWARD",
           "freshness": "stale",
           "as_of": "2026-07-02",
-          "age_days": 176
+          "age_days": 177
         },
         {
           "name": "0DTE Stress Share",
           "source": "manual: Cboe / video transcript snapshot",
           "freshness": "stale",
           "as_of": "2026-06",
-          "age_days": 193
+          "age_days": 194
         },
         {
           "name": "Bank Reserves",
           "source": "auto: FRED WRESBAL / Federal Reserve H.4.1",
           "freshness": "stale",
           "as_of": "2026-07-01",
-          "age_days": 177
+          "age_days": 178
         },
         {
           "name": "Treasury General Account",
           "source": "auto: FRED WTREGEN / Treasury General Account",
           "freshness": "stale",
           "as_of": "2026-07-01",
-          "age_days": 177
+          "age_days": 178
         },
         {
           "name": "SOFR - ON RRP Spread",
           "source": "auto: FRED SOFR minus RRPONTSYAWARD",
           "freshness": "stale",
           "as_of": "2026-07-02",
-          "age_days": 176
+          "age_days": 177
         },
         {
           "name": "0DTE Stress Share",
           "source": "manual: Cboe / video transcript snapshot",
           "freshness": "stale",
           "as_of": "2026-06",
-          "age_days": 193
+          "age_days": 194
         }
       ],
       "low_confidence_used": [
